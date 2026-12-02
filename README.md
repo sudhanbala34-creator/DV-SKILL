@@ -386,6 +386,26 @@ Successfully cleaned and preprocessed the Automobile Dataset. The final dataset 
 **Project:** Automobile Dataset Analysis  
 **Week:** 11
 
+## Week 12
+## Project Summary
+
+In this project, I analyzed automobile data using Python and data visualization libraries such as Pandas, NumPy, Matplotlib and Seaborn.
+
+I created different visualizations to understand automobile prices, horsepower, engine size, fuel efficiency, vehicle weight and brand performance.
+
+Through scatter plots, box plots, bar charts and heatmaps, I explored the relationships between automobile features and identified pricing patterns across different manufacturers.
+
+This project helped me understand how data visualization can be used to analyze real-world data and make better business decisions.
+
+## Learning Outcomes
+
+- Learned to load and analyze CSV datasets.
+- Improved my Python and Pandas skills.
+- Learned to create different types of graphs.
+- Understood correlation between numerical features.
+- Gained practical experience with Google Colab.
+- Learned how to present data analysis results.
+
 
 
 
