@@ -406,6 +406,30 @@ This project helped me understand how data visualization can be used to analyze 
 - Gained practical experience with Google Colab.
 - Learned how to present data analysis results.
 
+## Week 13
+# Week 13 - Hotel Booking Demand Analytics
+
+## Overview
+Analyzed hotel booking data from City Hotels and Resort Hotels using Python to understand reservation patterns, cancellations, and pricing.
+
+## Tools Used
+Python, Pandas, NumPy, Matplotlib, Seaborn, and Google Colab.
+
+## Work Completed
+- Explored hotel booking data.
+- Handled missing values and duplicates.
+- Created total_stay_duration and total_guests features.
+- Analyzed cancellation percentages.
+- Compared City Hotel and Resort Hotel bookings.
+- Detected outliers in lead_time and ADR using IQR.
+- Created data visualizations.
+
+## Output
+Cleaned dataset, cancellation analysis, outlier detection, and visualizations.
+
+## Conclusion
+The project identifies important booking and cancellation patterns that can help hotels improve reservation management and revenue planning.
+
 
 
 
