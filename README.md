@@ -352,6 +352,40 @@ This project helps improve understanding of data cleaning, feature engineering, 
 
 The project demonstrates basic data analysis techniques to prepare house sales data and identify unusual property prices.
 
+## Week 11
+# Automobile Dataset Analysis – Week 11
+
+## Project Overview
+This project focuses on cleaning and preprocessing the Automobile Dataset using Python in Google Colab.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+
+## Tasks Performed
+- Loaded and inspected the dataset.
+- Identified and handled missing values.
+- Converted columns into appropriate data types.
+- Created new features:
+  - Power-to-Weight Ratio
+  - Combined MPG
+- Analyzed automobile body styles and engine locations.
+- Removed duplicate records.
+- Exported the cleaned dataset.
+
+## Project Output
+**Output File:** `automobile_cleaned.csv`
+
+## Conclusion
+Successfully cleaned and preprocessed the Automobile Dataset. The final dataset is ready for further analysis and visualization in **Week 12**.
+ 
+**Project:** Automobile Dataset Analysis  
+**Week:** 11
+
 
 
 
