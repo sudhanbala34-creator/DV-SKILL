@@ -430,6 +430,29 @@ Cleaned dataset, cancellation analysis, outlier detection, and visualizations.
 ## Conclusion
 The project identifies important booking and cancellation patterns that can help hotels improve reservation management and revenue planning.
 
+## Week 14
+# Week 14 - Hotel Booking Visualization
+
+## Overview
+Analyzed hotel booking data using Python to understand cancellation patterns, monthly demand, pricing changes, and revenue management.
+
+## Tools Used
+Python, Pandas, NumPy, Matplotlib, Seaborn, and Google Colab.
+
+## Work Completed
+- Compared cancellation rates across market segments and hotel types.
+- Visualized monthly arrival trends.
+- Analyzed monthly ADR fluctuations.
+- Compared lead time for canceled and non-canceled bookings.
+- Identified peak and low-demand periods.
+- Developed revenue management recommendations.
+
+## Output
+Comparative bar charts, monthly trend charts, ADR visualizations, lead time box plots, and hospitality insights.
+
+## Conclusion
+The analysis helps understand customer booking behaviour and supports better hotel pricing, cancellation reduction, and revenue management strategies.
+
 
 
 
